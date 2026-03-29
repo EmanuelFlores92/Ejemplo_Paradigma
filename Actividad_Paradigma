@@ -1,0 +1,11 @@
+# Definimos la "plantilla" o Clase
+class Perro:
+    def __init__(self, nombre):
+        self.nombre = nombre  # Atributo
+
+    def saludar(self):     # Método (acción)
+        return f"{self.nombre} dice: ¡Guau!"
+
+# Creamos un objeto basado en esa clase
+mi_perro = Perro("Firulais")
+print(mi_perro.saludar())
